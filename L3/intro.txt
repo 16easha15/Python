@@ -1,0 +1,12 @@
+Control Statements
+	Selection Statements-->1 time
+	    ticket 
+	    toss
+	    if statement
+	    match case statement 3.10
+	Iteration Statements-->n times
+	     pass
+	     bowling/batting
+	     while loop
+	     for loop
+
